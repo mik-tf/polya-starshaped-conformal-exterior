@@ -1,0 +1,61 @@
+import PolyaStarShapedConformal
+
+/-!
+# Complete Axiom Audit for PolyaStarShapedConformal
+
+Verifies that EVERY exported theorem across `ConformalGeometry.lean`,
+`MinorantsAndCeiling.lean`, and `ConformalAssembly.lean` depends ONLY on
+standard Lean 4 kernel axioms (`propext`, `Classical.choice`, `Quot.sound`)
+with zero `sorryAx`, zero `native_decide`, and zero custom axioms.
+-/
+
+-- ConformalGeometry.lean
+#print axioms PolyaStarShapedConformal.foliation_drho_ge_one
+#print axioms PolyaStarShapedConformal.foliation_x_dot_grad_u_pos
+#print axioms PolyaStarShapedConformal.morawetz_interior_rate_ge_one
+#print axioms PolyaStarShapedConformal.morawetz_reflection_jump_pos
+#print axioms PolyaStarShapedConformal.morawetz_gliding_rate_ge_one
+#print axioms PolyaStarShapedConformal.conformalLambda_pos
+#print axioms PolyaStarShapedConformal.conformalLambda_exact_margin
+#print axioms PolyaStarShapedConformal.convex_shell_dot_w_ge_one
+#print axioms PolyaStarShapedConformal.radial_exterior_dot_w_nonneg
+#print axioms PolyaStarShapedConformal.collar_ode_escape_strict_pos
+#print axioms PolyaStarShapedConformal.rescaling_exact_cancellation
+#print axioms PolyaStarShapedConformal.bernoulli_sub_le_powF
+#print axioms PolyaStarShapedConformal.collar_measure_odd_dim_bound
+#print axioms PolyaStarShapedConformal.collar_measure_dim2_bound
+
+-- MinorantsAndCeiling.lean
+#print axioms PolyaStarShapedConformal.circle_cauchy_schwarz_sq
+#print axioms PolyaStarShapedConformal.p2plus_surplus
+#print axioms PolyaStarShapedConformal.p2fl_surplus
+#print axioms PolyaStarShapedConformal.p3plus_surplus
+#print axioms PolyaStarShapedConformal.vaaler2_surplus
+#print axioms PolyaStarShapedConformal.vaaler3_surplus
+#print axioms PolyaStarShapedConformal.vaaler4_surplus
+#print axioms PolyaStarShapedConformal.p2plus_factor_ge_37_200
+#print axioms PolyaStarShapedConformal.p2plus_nonneg
+#print axioms PolyaStarShapedConformal.p2fl_two_square_sos_nonneg
+#print axioms PolyaStarShapedConformal.degree_J_unitarity_ceiling
+#print axioms PolyaStarShapedConformal.degree_2_and_1_ceilings
+#print axioms PolyaStarShapedConformal.flat_single_tier_wall_3_4
+#print axioms PolyaStarShapedConformal.santalo_bounce_conservation
+#print axioms PolyaStarShapedConformal.santalo_tiered_J2_rewrite
+#print axioms PolyaStarShapedConformal.flat_santalo_wall_7_9
+#print axioms PolyaStarShapedConformal.santalo_threshold_ordering
+
+-- ConformalAssembly.lean
+#print axioms PolyaStarShapedConformal.positive_operator_trace_drop
+#print axioms PolyaStarShapedConformal.positive_operator_trace_drop_dirichlet
+#print axioms PolyaStarShapedConformal.positive_operator_trace_drop_neumann
+#print axioms PolyaStarShapedConformal.delta_limit_ge
+#print axioms PolyaStarShapedConformal.delta_limit_le
+#print axioms PolyaStarShapedConformal.theorem_conformal_master_assembly
+#print axioms PolyaStarShapedConformal.theorem_starshaped_p2plus_zero_po
+#print axioms PolyaStarShapedConformal.theorem_starshaped_vaaler2_zero_po
+#print axioms PolyaStarShapedConformal.theorem_starshaped_p3plus_vorobets
+#print axioms PolyaStarShapedConformal.theorem_starshaped_vaaler3_vorobets
+#print axioms PolyaStarShapedConformal.theorem_starshaped_vaaler4_gk12_dim2
+#print axioms PolyaStarShapedConformal.corollary_multiply_connected_neumann_pos
+#print axioms PolyaStarShapedConformal.corollary_multiply_connected_zero_po
+#print axioms PolyaStarShapedConformal.witness_vaaler2_Q_check

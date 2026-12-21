@@ -1,0 +1,8 @@
+name = "polya_starshaped_conformal"
+version = "1.0.0"
+defaultTargets = ["PolyaStarShapedConformal"]
+
+[[lean_lib]]
+name = "PolyaStarShapedConformal"
+roots = ["PolyaStarShapedConformal"]
+globs = ["PolyaStarShapedConformal", "PolyaStarShapedConformal.+"]

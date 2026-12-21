@@ -1,0 +1,13 @@
+# Standalone Lean 4 Kernel Audit (leanchecker)
+TIMESTAMP_UTC=2026-12-20T23:57:12Z
+ARCH=x86_64-unknown-linux-gnu
+LEAN_VERSION=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+PEAK_MEM_MB=1190
+SOURCE_SHA256:
+b9a76e15a3a68bd4098fe578fd55c4c7c6ed08828910add710259f772aac7858  PolyaStarShapedConformal.lean
+6e2dfdb63f67a72d83a6cfeea75efb55c9ae56fa10faa67ece578f9146295b66  PolyaStarShapedConformal/ConformalAssembly.lean
+5f8bd70923cb43f55d5ea50ac2900c7b3e081bb9b90f6038a7329aa882139667  PolyaStarShapedConformal/ConformalGeometry.lean
+89baf37e1a3ea53f37b666dc2abbf60f28cf86e4d2b3dedf7a89fcefce339ab4  PolyaStarShapedConformal/MinorantsAndCeiling.lean
+d4af8c0c34110fb373f6157e3cfd7808d85004517b0f260532c13c2e78177ed7  PolyaStarShapedConformal/OrderedField.lean
+223266cfbd647b0bba542429c6cde6015487c9ba19c0225c18894d1bc999bfca  AxiomsCheck.lean
+LEANCHECKER_EXIT=0

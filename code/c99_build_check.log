@@ -1,0 +1,21 @@
+C99 zero-libm interval certifier and C++ radial-ODE duality build and parity check
+
+[Certifier]
+Source: code/certify_conformal_geodesics_c99.c
+Role: standalone outward-rounded IEEE-754 interval certifier (proof-supporting certificate; zero libm)
+Flags: -std=c99 -Wall -Wextra -Werror -frounding-math -fno-fast-math -ffp-contract=off -mno-fma -fno-builtin
+NEEDED(-O0)=libc.so.6
+NEEDED(-O2)=libc.so.6
+FMA=0 (objdump -d O0=0, O2=0)
+CERT_SHA256(-O0)=fbbf421f66cfb99cd4a29f66f9e2a2e3d6d7eea81fba0ee20141faad5de62f93
+CERT_SHA256(-O2)=fbbf421f66cfb99cd4a29f66f9e2a2e3d6d7eea81fba0ee20141faad5de62f93
+Parity: -O0 == -O2 (byte-identical)
+
+[RadialDualityCorroborator]
+Source: code/verify_conformal_radial_duality.cpp
+Role: non-tautological radial-ODE relative inside-outside duality corroboration (evidence only)
+Flags: -std=c++17 -Wall -Wextra -Werror -ffp-contract=off -mno-fma
+FMA=0 (objdump -d O0=0, O2=0)
+RAD_SHA256(-O0)=afb03685edcc5d81e472015e030d05749dd80fe4d032d335b0c2fad8ff997d14
+RAD_SHA256(-O2)=afb03685edcc5d81e472015e030d05749dd80fe4d032d335b0c2fad8ff997d14
+Parity: -O0 == -O2 (byte-identical)

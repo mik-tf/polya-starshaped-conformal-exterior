@@ -1,0 +1,49 @@
+'PolyaStarShapedConformal.foliation_drho_ge_one' does not depend on any axioms
+'PolyaStarShapedConformal.foliation_x_dot_grad_u_pos' depends on axioms: [propext]
+'PolyaStarShapedConformal.morawetz_interior_rate_ge_one' does not depend on any axioms
+'PolyaStarShapedConformal.morawetz_reflection_jump_pos' depends on axioms: [propext]
+'PolyaStarShapedConformal.morawetz_gliding_rate_ge_one' does not depend on any axioms
+'PolyaStarShapedConformal.conformalLambda_pos' depends on axioms: [propext]
+'PolyaStarShapedConformal.conformalLambda_exact_margin' depends on axioms: [propext]
+'PolyaStarShapedConformal.convex_shell_dot_w_ge_one' depends on axioms: [propext]
+'PolyaStarShapedConformal.radial_exterior_dot_w_nonneg' does not depend on any axioms
+'PolyaStarShapedConformal.collar_ode_escape_strict_pos' depends on axioms: [propext]
+'PolyaStarShapedConformal.rescaling_exact_cancellation' does not depend on any axioms
+'PolyaStarShapedConformal.bernoulli_sub_le_powF' depends on axioms: [propext]
+'PolyaStarShapedConformal.collar_measure_odd_dim_bound' depends on axioms: [propext]
+'PolyaStarShapedConformal.collar_measure_dim2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaStarShapedConformal.circle_cauchy_schwarz_sq' depends on axioms: [propext]
+'PolyaStarShapedConformal.p2plus_surplus' depends on axioms: [propext]
+'PolyaStarShapedConformal.p2fl_surplus' depends on axioms: [propext]
+'PolyaStarShapedConformal.p3plus_surplus' depends on axioms: [propext]
+'PolyaStarShapedConformal.vaaler2_surplus' depends on axioms: [propext]
+'PolyaStarShapedConformal.vaaler3_surplus' depends on axioms: [propext]
+'PolyaStarShapedConformal.vaaler4_surplus' depends on axioms: [propext]
+'PolyaStarShapedConformal.p2plus_factor_ge_37_200' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaStarShapedConformal.p2plus_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaStarShapedConformal.p2fl_two_square_sos_nonneg' depends on axioms: [propext]
+'PolyaStarShapedConformal.degree_J_unitarity_ceiling' depends on axioms: [propext, Quot.sound]
+'PolyaStarShapedConformal.degree_2_and_1_ceilings' depends on axioms: [propext]
+'PolyaStarShapedConformal.flat_single_tier_wall_3_4' depends on axioms: [propext]
+'PolyaStarShapedConformal.santalo_bounce_conservation' depends on axioms: [propext]
+'PolyaStarShapedConformal.santalo_tiered_J2_rewrite' depends on axioms: [propext]
+'PolyaStarShapedConformal.flat_santalo_wall_7_9' depends on axioms: [propext]
+'PolyaStarShapedConformal.santalo_threshold_ordering' depends on axioms: [propext]
+'PolyaStarShapedConformal.positive_operator_trace_drop' does not depend on any axioms
+'PolyaStarShapedConformal.positive_operator_trace_drop_dirichlet' does not depend on any axioms
+'PolyaStarShapedConformal.positive_operator_trace_drop_neumann' does not depend on any axioms
+'PolyaStarShapedConformal.delta_limit_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaStarShapedConformal.delta_limit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaStarShapedConformal.theorem_conformal_master_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaStarShapedConformal.theorem_starshaped_p2plus_zero_po' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaStarShapedConformal.theorem_starshaped_vaaler2_zero_po' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaStarShapedConformal.theorem_starshaped_p3plus_vorobets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolyaStarShapedConformal.theorem_starshaped_vaaler3_vorobets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaStarShapedConformal.theorem_starshaped_vaaler4_gk12_dim2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PolyaStarShapedConformal.corollary_multiply_connected_neumann_pos' depends on axioms: [propext]
+'PolyaStarShapedConformal.corollary_multiply_connected_zero_po' depends on axioms: [propext]
+'PolyaStarShapedConformal.witness_vaaler2_Q_check' depends on axioms: [propext, Classical.choice, Quot.sound]

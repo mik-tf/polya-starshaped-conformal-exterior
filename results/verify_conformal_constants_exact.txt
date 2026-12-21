@@ -1,0 +1,9 @@
+=== Exact Rational (Zero-Float) Verification: polya-starshaped-conformal-exterior ===
+[PASS] 1. Machin pi in (3.141592653590, 3.141592653590) (exact Fraction)
+[PASS] 2. P_2^+: mu_0 = 119/400, R1 >= 37/200 > 0, 0 <= P_2^+ <= {x}, 4*mu_0-1 = 19/100
+[PASS] 3. P_2^{fl,rat}: SOS floor -18/625, Santalo thresh = 791/986 (0.802231) < 319/384 (0.830729)
+[PASS] 4. P_3^{+,rat}: mu_0 = 17/50, R2 >= 1/100 > 0, 4*mu_0-1 = 9/25
+[PASS] 5. Vaaler P_2^V/P_3^V/P_4^V: surpluses = 1/3, 1/2, 3/5 (exact)
+[PASS] 6. Hard Degree-J Unitarity Ceiling: c_2<=1/3, c_1<=1/4 => walls rho^(2)>3/4, rho^(1)>7/9 (Santalo), 4/5 (non-Santalo)
+[PASS] 7. Multiply-connected Neumann bracketing margins verified for all 5 tiers
+ALL EXACT RATIONAL CHECKS PASSED (ZERO FLOATS USED).
