@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Dirichlet and Neumann Laplacians; star-shaped domains; conformal exterior metric; relative scattering; Weyl asymptotics; Lean 4.
 
-*Version 1.0, 2026-12-21. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-21. DOI: [10.5281/zenodo.25467547](https://doi.org/10.5281/zenodo.25467547). CC BY 4.0.*
 
 # Introduction and Main Results {#sec.intro}
 
@@ -617,7 +617,7 @@ By deforming the exterior metric via a compactly supported smooth conformal fact
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/polya-starshaped-conformal-exterior; the archived DOI is added in version 1.0.1. Table 4 summarizes the layout of the companion verification archive.
+The code and data are archived at https://github.com/mik-tf/polya-starshaped-conformal-exterior (DOI: 10.5281/zenodo.25467547). Table 4 summarizes the layout of the companion verification archive.
 
 | Directory | Contents |
 |------------|--------------------------------------------------------------------------|

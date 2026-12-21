@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Dirichlet and Neumann Laplacians; star-shaped domains; conformal exterior metric; relative scattering; Weyl asymptotics; Lean 4.
 
-*Version 1.0, 2026-12-21. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-21. DOI: [10.5281/zenodo.25467547](https://doi.org/10.5281/zenodo.25467547). This text is licensed under CC BY 4.0.*
 
 # Why deeply indented stars hit a ceiling in flat space {#sec.wall}
 
