@@ -2,7 +2,7 @@
 title: "Bending Outside Rays to Count Star-Shaped Drum Vibrations"
 description: "A plain-language companion introduction to Asymptotic Dirichlet and Neumann Polya Bounds for All Smooth Strictly Star-Shaped Domains in All Dimensions via Conformal Exterior Metrics."
 author: "Michaël Perreault"
-date: "2026-12-21"
+date: "2026-12-26"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -20,19 +20,19 @@ header_title: "Bending outside rays to count star-shaped drum vibrations"
 
 Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
-**Abstract.** This companion introduction to the research paper *Asymptotic Dirichlet and Neumann Pólya Bounds for All Smooth Strictly Star-Shaped Domains in All Dimensions via Conformal Exterior Metrics* explains why deeply indented star-shaped cavities defeat earlier flat-space scattering proofs of Pólya's conjecture and how a smooth conformal deformation of the empty space outside the cavity removes that obstruction. For any bounded smooth strictly star-shaped cavity $\Omega \subset \mathbb{R}^d$ ($d \ge 2$), the paper proves that at high frequencies the clamped (Dirichlet) eigenvalue count stays below the Weyl volume benchmark $W_d(\Omega, k^2)$ by at least $(1/3) B_d(\Omega, k^2)$, while the free (Neumann) count stays above it by at least $(1/3) B_d(\Omega, k^2)$, without assuming convexity, shadow-ratio thresholds, or Ivrii's open periodic-billiard conjecture. Importing known measure-zero theorems for 3-bounce and 4-bounce interior billiards sharpens the factor $1/3$ to $1/2$ in all dimensions and $3/5$ in two dimensions, and extends the Neumann bound to punctured star-shaped domains with holes.
+**Abstract.** This companion introduction to the research paper *Asymptotic Dirichlet and Neumann Pólya Bounds for All Smooth Strictly Star-Shaped Domains in All Dimensions via Conformal Exterior Metrics* explains why deeply indented star-shaped cavities defeat earlier flat-space scattering proofs of Pólya's conjecture and how a smooth conformal deformation of the empty space outside the cavity removes that obstruction. Stronger unconditional asymptotic bounds ($\mp \frac{1}{2} B_d$ in all $d \ge 2$ and $\mp \frac{3}{5} B_2$ in $d = 2$) for all bounded smooth Euclidean domains were already proved by Filonov and Safarov [FS10] (with [Vor94] and [GK12]); here we give an independent, self-contained conformal-exterior-metric proof. For any bounded smooth strictly star-shaped cavity $\Omega \subset \mathbb{R}^d$ ($d \ge 2$), the paper proves that at high frequencies the clamped (Dirichlet) eigenvalue count stays below the Weyl volume benchmark $W_d(\Omega, k^2)$ by at least $(1/3) B_d(\Omega, k^2)$, while the free (Neumann) count stays above it by at least $(1/3) B_d(\Omega, k^2)$, without assuming convexity, shadow-ratio thresholds, or Ivrii's open periodic-billiard conjecture. Importing known measure-zero theorems for 3-bounce and 4-bounce interior billiards sharpens the factor $1/3$ to $1/2$ in all dimensions and $3/5$ in two dimensions, and extends the Neumann bound to perforated star-shaped domains with holes.
 
 **Keywords.** Pólya's conjecture; Dirichlet and Neumann Laplacians; star-shaped domains; conformal exterior metric; relative scattering; Weyl asymptotics; Lean 4.
 
-*Version 1.0.1, 2026-12-21. DOI: [10.5281/zenodo.25467547](https://doi.org/10.5281/zenodo.25467547). This text is licensed under CC BY 4.0.*
+*Version 1.1, 2026-12-26. DOI: [10.5281/zenodo.25467547](https://doi.org/10.5281/zenodo.25467547). This text is licensed under CC BY 4.0.*
 
 # Why deeply indented stars hit a ceiling in flat space {#sec.wall}
 
 Imagine a $d$-dimensional acoustic cavity $\Omega$ shaped like a smooth star: there is a central point inside $\Omega$ from which every point of the boundary wall $\partial\Omega$ is visible in a straight line at a nonzero angle ($x \cdot \nu(x) > 0$). When the boundary is clamped, the cavity vibrates at Dirichlet squared frequencies $0 < \lambda_1 < \lambda_2 \le \cdots$, counted by $N_D(\Omega, k^2)$; when the boundary is free, it vibrates at Neumann squared frequencies $0 = \mu_0 < \mu_1 \le \cdots$, counted by $N_N(\Omega, k^2)$. Pólya's 1954 conjecture [Pol54] asks whether $N_D(\Omega, k^2) \le W_d(\Omega, k^2) \le N_N(\Omega, k^2)$ holds for every $k > 0$, where $W_d(\Omega, k^2)$ is the leading Weyl volume term and $B_d(\Omega, k^2)$ is the boundary surface-area term.
 
-Pólya's inequality is known for all frequencies on Euclidean balls [FLPS23] and on simply connected planar regions for both clamped [TW26a] and free [TW26b] walls. In three and higher dimensions, general non-convex domains remained open without assuming Ivrii's unproved periodic-billiard conjecture [Ivr80, SV97]. Earlier high-frequency exterior-scattering papers [Per26e, Per26f, Per26g] replaced the interior counting problem by studying waves bouncing off the outside of $\Omega$ in flat Euclidean space. That strategy works cleanly whenever $\Omega$ is convex or nearly convex, because almost every outside ray hits $\partial\Omega$ once and escapes cleanly to infinity.
+Pólya's inequality is known for all frequencies on Euclidean balls [FLPS23] and on simply connected planar regions for both clamped [TW26a] and free Lipschitz [TW26b] walls, while unconditional asymptotic Pólya bounds ($\mp \frac{1}{2} B_d$ in all $d \ge 2$ and $\mp \frac{3}{5} B_2$ in $d = 2$) for all bounded smooth Euclidean domains were already proved by Filonov and Safarov [FS10] (with [Vor94] and [GK12]). Within the independent exterior-scattering approach [Per26e, Per26f, Per26g], the interior counting problem is studied by bouncing waves off the outside of $\Omega$ in flat Euclidean space. That strategy works cleanly whenever $\Omega$ is convex or nearly convex, because almost every outside ray hits $\partial\Omega$ once and escapes cleanly to infinity.
 
-When a star-shaped cavity has deep valleys, however, flat exterior rays launched from one lobe slam directly into neighboring lobes. The companion paper proves a sharp flat-space ceiling (Theorem 3): any flat-space trigonometric-minorant proof with no periodic-orbit input hits a method ceiling whenever the fraction $\rho^{(1)}(\Omega)$ of single-bounce escaping rays drops to or below $7/9 \approx 0.7778$. Deeply indented stars easily fall below $7/9$, as illustrated in Figure 1 for the 2D 5-lobe star ($\rho^{(1)}_{\mathrm{flat}} \le 0.7697$) and the 3D smooth 8-band star ($\rho^{(1)}_{\mathrm{flat}} \le 0.7205$).
+When a star-shaped cavity has deep valleys, however, flat exterior rays launched from one lobe slam directly into neighboring lobes. The companion paper proves a sharp flat-space ceiling (Theorem 3) on the weakened single-parameter tiered guarantee with no periodic-orbit input: it stops whenever the fraction $\rho^{(1)}(\Omega)$ of single-bounce escaping rays drops to or below $7/9 \approx 0.7778$. Deeply indented stars easily fall below $7/9$, as illustrated in Figure 1 for the 2D 5-lobe star ($\rho^{(1)}_{\mathrm{flat}} \le 0.76972$) and the 3D smooth 8-band star ($\rho^{(1)}_{\mathrm{flat}} \le 0.72052$).
 
 \begin{figure}[H]
 \centering
@@ -87,6 +87,8 @@ Claude (Anthropic) and Gemini (Google) were used in December 2026, under the aut
 # References {#sec.references .unnumbered}
 
 [FLPS23] N. Filonov, M. Levitin, I. Polterovich, D. A. Sher, "Pólya's conjecture for Euclidean balls", Invent. Math. 234 (2023), 129-169. https://doi.org/10.1007/s00222-023-01198-1
+
+[FS10] N. D. Filonov, Yu. G. Safarov, "Asymptotic estimates of the difference between the Dirichlet and Neumann counting functions", Funct. Anal. Appl. 44 (2010), 286-294. https://doi.org/10.1007/s10688-010-0039-5
 
 [GK12] A. Glutsyuk, Yu. Kudryashov, "No planar billiard possesses an open set of quadrilateral trajectories", J. Mod. Dyn. 6 (2012), 287-326.
 

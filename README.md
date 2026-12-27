@@ -1,13 +1,13 @@
 # Asymptotic Dirichlet and Neumann Pólya Bounds for All Smooth Strictly Star-Shaped Domains in All Dimensions via Conformal Exterior Metrics
 
 Author: Michaël Perreault (ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher)
-Version 1.0.1, 2026-12-21.
+Version 1.1, 2026-12-26.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467547.svg)](https://doi.org/10.5281/zenodo.25467547)
 
 ## Summary
 
-Let $\Omega \subset \mathbb{R}^d$ ($d \ge 2$) be any bounded open domain with $C^\infty$ boundary $\partial\Omega$ that is strictly star-shaped about a point (without loss of generality the origin, so $x \cdot \nu(x) > 0$ everywhere on $\partial\Omega$), with arbitrary non-convex indentations and arbitrarily small Euclidean exterior single-bounce escape ratio $\rho^{(1)}(\Omega) \ll 1/2$. Without assuming convexity, Euclidean shadow-ratio thresholds, or Ivrii's open periodic-billiard conjecture, this paper establishes:
+Stronger unconditional asymptotic Dirichlet and Neumann Pólya bounds ($\mp \frac{1}{2} B_d$ in all $d \ge 2$ and $\mp \frac{3}{5} B_2$ in $d = 2$) for all bounded smooth Euclidean domains were already established by Filonov and Safarov (Funct. Anal. Appl. 44 (2010), 286-294, Theorem 1.4 and proof of Theorem 2.1 at (2.3), with Vorobets 1994) and Glutsyuk and Kudryashov (J. Mod. Dyn. 6 (2012), Theorem 2). Let $\Omega \subset \mathbb{R}^d$ ($d \ge 2$) be any bounded open domain with $C^\infty$ boundary $\partial\Omega$ that is strictly star-shaped about a point (without loss of generality the origin, so $x \cdot \nu(x) > 0$ everywhere on $\partial\Omega$), with arbitrary non-convex indentations and arbitrarily small Euclidean exterior single-bounce escape ratio $\rho^{(1)}(\Omega) \ll 1/2$. Without assuming convexity, Euclidean shadow-ratio thresholds, or Ivrii's open periodic-billiard conjecture, this paper gives an independent, self-contained conformal-exterior-metric scattering proof of:
 
 - **Primary Unconditional Theorem ($N = 2$, all $d \ge 2$):** With no periodic-orbit input, every smooth strictly star-shaped domain $\Omega \subset \mathbb{R}^d$ satisfies
   $$N_D(\Omega, k^2) \le W_d(\Omega, k^2) - \frac{1}{3} B_d(\Omega, k^2) + o(k^{d-1}), \qquad N_N(\Omega, k^2) \ge W_d(\Omega, k^2) + \frac{1}{3} B_d(\Omega, k^2) + o(k^{d-1})$$
